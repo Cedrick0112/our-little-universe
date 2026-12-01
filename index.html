@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Little Universe ♡</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- BACKGROUND                               -->
+    <!-- ========================================= -->
+
+    <div class="stars"></div>
+
+
+    <!-- ========================================= -->
+    <!-- WEBSITE WRAPPER                           -->
+    <!-- ========================================= -->
+
+    <div class="wrap">
+
+
+        <!-- ========================================= -->
+        <!-- HEADER                                   -->
+        <!-- ========================================= -->
+
+        <header class="top">
+
+            <div class="brand">
+                our little universe ♡
+            </div>
+
+            <div class="pill">
+                made with love
+            </div>
+
+        </header>
+
+
+        <!-- ========================================= -->
+        <!-- SCREEN 1: LOGIN                           -->
+        <!-- ========================================= -->
+
+        <section id="login" class="screen active center">
+
+            <div class="card login">
+
+                <div class="eyebrow">
+                    a little place just for you
+                </div>
+
+                <img
+                    src="profile.jpg"
+                    alt="Our profile picture"
+                    class="profile-pic"
+                >
+
+                <span class="heart">♡</span>
+
+                <h1>Welcome, Sayang.</h1>
+
+                <p>
+                    Some memories are too special to keep in one place.
+                    <br>
+                    So I made you a little world of ours.
+                </p>
+
+
+                <!-- PASSWORD INPUT -->
+
+                <input
+                    type="password"
+                    id="password"
+                    class="input"
+                    placeholder="Enter dulu password sini"
+                >
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button
+                    class="btn"
+                    onclick="login()"
+                >
+                    Enter our universe ♡
+                </button>
+
+
+                <!-- LOGIN ERROR MESSAGE -->
+
+                <div
+                    class="error"
+                    id="loginError"
+                ></div>
+
+
+                <!-- PASSWORD HINT -->
+
+                <p class="small">
+                    Hint: mana buli hint HAHAHA ✨
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================= -->
+        <!-- SCREEN 2: MINI GAME / QUIZ                -->
+        <!-- ========================================= -->
+
+        <section id="game" class="screen center">
+
+            <div class="card game">
+
+                <div class="eyebrow">
+                    before you enter...
+                </div>
+
+                <h2>
+                    One little game, love ♡
+                </h2>
+
+                <p>
+                    Let's see how well you remember our little story.
+                </p>
+
+
+                <!-- QUIZ PROGRESS BAR -->
+
+                <div class="progress-container">
+
+                    <div
+                        class="progress"
+                        id="progress"
+                    ></div>
+
+                </div>
+
+
+                <!-- QUIZ QUESTION -->
+
+                <div
+                    id="question"
+                    class="question"
+                ></div>
+
+
+                <!-- QUIZ ANSWERS -->
+
+                <div
+                    id="answers"
+                    class="answers"
+                ></div>
+
+
+                <!-- QUIZ FEEDBACK -->
+
+                <div
+                    id="gameHint"
+                    class="small"
+                >
+                    Choose an answer to continue
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================= -->
+        <!-- SCREEN 3: MAIN ANNIVERSARY WEBSITE         -->
+        <!-- ========================================= -->
+
+        <section id="main" class="screen dashboard">
+
+
+            <!-- ========================================= -->
+            <!-- HERO SECTION                              -->
+            <!-- ========================================= -->
+
+            <section class="hero">
+
+                <div class="eyebrow">
+                    to my favorite person
+                </div>
+
+                <h1>
+                    Happy 7th Anniversary,
+                    <i>Sayang.</i>
+                </h1>
+
+                <p>
+                    Seven years since 1 December 2019.
+                    Welcome to our little universe 
+                    a place made from all the moments
+                    that made me fall for you, again and again.
+                </p>
+
+                <span class="heart">♡</span>
+
+
+                <!-- ========================================= -->
+                <!-- RELATIONSHIP TIMER                        -->
+                <!-- ========================================= -->
+
+                <div class="love-timer">
+
+                    <div class="timer-title">
+                        Together since 1 December 2019 ♡
+                    </div>
+
+
+                    <!-- TIMER VALUES -->
+
+                    <div class="timer-grid">
+
+                        <div class="timer-unit">
+
+                            <strong id="timerDays">
+                                0
+                            </strong>
+
+                            <span>
+                                days
+                            </span>
+
+                        </div>
+
+
+                        <div class="timer-unit">
+
+                            <strong id="timerHours">
+                                00
+                            </strong>
+
+                            <span>
+                                hours
+                            </span>
+
+                        </div>
+
+
+                        <div class="timer-unit">
+
+                            <strong id="timerMinutes">
+                                00
+                            </strong>
+
+                            <span>
+                                minutes
+                            </span>
+
+                        </div>
+
+
+                        <div class="timer-unit">
+
+                            <strong id="timerSeconds">
+                                00
+                            </strong>
+
+                            <span>
+                                seconds
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="timer-note">
+                        and counting… every second with you is my favorite ♡
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================= -->
+            <!-- NAVIGATION                                 -->
+            <!-- ========================================= -->
+
+            <nav class="nav">
+
+                <button
+                    class="active"
+                    onclick="showSection('memories', this)"
+                >
+                    Memories
+                </button>
+
+                <button
+                    onclick="showSection('timeline', this)"
+                >
+                    Our Story
+                </button>
+
+                <button
+                    onclick="showSection('reasons', this)"
+                >
+                    Reasons I Love You
+                </button>
+
+                <button
+                    onclick="showSection('letter', this)"
+                >
+                    A Letter
+                </button>
+
+                <button
+                    onclick="showSection('music', this)"
+                >
+                    Bikin feeling2 kadialo ♫
+                </button>
+
+            </nav>
+
+
+            <!-- ========================================= -->
+            <!-- SECTION 1: MEMORIES                       -->
+            <!-- ========================================= -->
+
+            <section
+                id="memories"
+                class="section active"
+            >
+
+                <div class="card section-card">
+
+                    <div class="eyebrow">
+                        captured moments
+                    </div>
+
+                    <h2>
+                        Little moments, forever memories.
+                    </h2>
+
+                    <p>
+                        Every picture holds a piece of us.
+                    </p>
+
+
+                    <!-- PHOTO GALLERY -->
+
+                    <div class="gallery">
+
+
+                        <!-- PHOTO 1 -->
+
+                        <div class="photo">
+
+                            <img
+                                src="photo1.jpg"
+                                alt="Memory 1"
+                            >
+
+                            <div class="photo-caption">
+                                A little piece of us ♡
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHOTO 2 -->
+
+                        <div class="photo">
+
+                            <img
+                                src="photo2.jpg"
+                                alt="Memory 2"
+                            >
+
+                            <div class="photo-caption">
+                                My favorite person
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHOTO 3 -->
+
+                        <div class="photo">
+
+                            <img
+                                src="photo3.jpg"
+                                alt="Memory 3"
+                            >
+
+                            <div class="photo-caption">
+                                Always you
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHOTO 4 -->
+
+                        <div class="photo">
+
+                            <img
+                                src="photo4.jpg"
+                                alt="Memory 4"
+                            >
+
+                            <div class="photo-caption">
+                                One of my favorite memories
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHOTO 5 -->
+
+                        <div class="photo">
+
+                            <img
+                                src="photo5.jpg"
+                                alt="Memory 5"
+                            >
+
+                            <div class="photo-caption">
+                                Together ♡
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHOTO 6 -->
+
+                        <div class="photo">
+
+                            <img
+                                src="photo6.jpg"
+                                alt="Memory 6"
+                            >
+
+                            <div class="photo-caption">
+                                A moment I treasure
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHOTO 7 -->
+
+                        <div class="photo">
+
+                            <img
+                                src="photo7.jpg"
+                                alt="Memory 7"
+                            >
+
+                            <div class="photo-caption">
+                                My happiness
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHOTO 8 -->
+
+                        <div class="photo">
+
+                            <img
+                                src="photo8.jpg"
+                                alt="Memory 8"
+                            >
+
+                            <div class="photo-caption">
+                                Just us
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHOTO 9 -->
+
+                        <div class="photo">
+
+                            <img
+                                src="photo9.jpg"
+                                alt="Memory 9"
+                            >
+
+                            <div class="photo-caption">
+                                Beautiful memories
+                            </div>
+
+                        </div>
+
+
+                        <!-- PHOTO 10 -->
+
+                        <div class="photo">
+
+                            <img
+                                src="photo10.jpg"
+                                alt="Memory 10"
+                            >
+
+                            <div class="photo-caption">
+                                Seven years and counting ♡
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================= -->
+            <!-- SECTION 2: OUR STORY                      -->
+            <!-- ========================================= -->
+
+            <section
+                id="timeline"
+                class="section"
+            >
+
+                <div class="card section-card">
+
+                    <div class="eyebrow">
+                        every chapter matters
+                    </div>
+
+                    <h2>
+                        Our story, in little chapters.
+                    </h2>
+
+
+                    <!-- TIMELINE -->
+
+                    <div class="timeline">
+
+
+                        <!-- CHAPTER 1 -->
+
+                        <div class="event">
+
+                            <div class="date">
+                                1 DECEMBER 2019
+                            </div>
+
+                            <h3>
+                                The beginning of us
+                            </h3>
+
+                            <p>
+                                The day our story officially began.
+                                I didn't know then how much you would
+                                become a part of my life.
+                            </p>
+
+                        </div>
+
+
+                        <!-- CHAPTER 2 -->
+
+                        <div class="event">
+
+                            <div class="date">
+                                OUR MEMORIES
+                            </div>
+
+                            <h3>
+                                Growing together
+                            </h3>
+
+                            <p>
+                                Through every laugh, every little fight,
+                                every adventure, and every moment,
+                                we slowly built a story of our own.
+                            </p>
+
+                        </div>
+
+
+                        <!-- CHAPTER 3 -->
+
+                        <div class="event">
+
+                            <div class="date">
+                                SEVEN YEARS
+                            </div>
+
+                            <h3>
+                                Still choosing each other
+                            </h3>
+
+                            <p>
+                                Seven years later, and you're still
+                                the person I want beside me.
+                            </p>
+
+                        </div>
+
+
+                        <!-- CHAPTER 4 -->
+
+                        <div class="event">
+
+                            <div class="date">
+                                OUR FUTURE
+                            </div>
+
+                            <h3>
+                                Many more chapters to come
+                            </h3>
+
+                            <p>
+                                This is only one part of our story.
+                                I can't wait to see what we will
+                                experience together next.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================= -->
+            <!-- SECTION 3: REASONS I LOVE YOU             -->
+            <!-- ========================================= -->
+
+            <section
+                id="reasons"
+                class="section"
+            >
+
+                <div class="card section-card">
+
+                    <div class="eyebrow">
+                        a thousand little reasons
+                    </div>
+
+                    <h2>
+                        Reasons why I love you.
+                    </h2>
+
+                    <p>
+                        Some things about you will always make me smile.
+                    </p>
+
+
+                    <!-- LOVE REASONS -->
+
+                    <div class="reasons">
+
+
+                        <div class="reason">
+
+                            <b>01</b>
+
+                            <p>
+                                Your smile can make my whole day better.
+                            </p>
+
+                        </div>
+
+
+                        <div class="reason">
+
+                            <b>02</b>
+
+                            <p>
+                                The way you care about the people you love.
+                            </p>
+
+                        </div>
+
+
+                        <div class="reason">
+
+                            <b>03</b>
+
+                            <p>
+                                You make ordinary moments feel special.
+                            </p>
+
+                        </div>
+
+
+                        <div class="reason">
+
+                            <b>04</b>
+
+                            <p>
+                                You are my favorite person to talk to.
+                            </p>
+
+                        </div>
+
+
+                        <div class="reason">
+
+                            <b>05</b>
+
+                            <p>
+                                Even when we argue, I still want us.
+                            </p>
+
+                        </div>
+
+
+                        <div class="reason">
+
+                            <b>06</b>
+
+                            <p>
+                                You make me look forward to tomorrow.
+                            </p>
+
+                        </div>
+
+
+                        <div class="reason">
+
+                            <b>07</b>
+
+                            <p>
+                                You're simply you, and that's enough.
+                            </p>
+
+                        </div>
+
+
+                        <div class="reason">
+
+                            <b>∞</b>
+
+                            <p>
+                                There are too many reasons to count.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================= -->
+            <!-- SECTION 4: LOVE LETTER                    -->
+            <!-- ========================================= -->
+
+            <section
+                id="letter"
+                class="section"
+            >
+
+                <div class="card section-card">
+
+                    <div class="eyebrow">
+                        something from my heart
+                    </div>
+
+                    <h2>
+                        To My Love, Happy 7th Anniversary ❤️
+                    </h2>
+
+
+                    <!-- LETTER -->
+
+                    <div class="letter">
+
+                        <p>
+                            Seven years.
+                        </p>
+
+                        <p>
+                            Sometimes I still can't believe we've made
+                            it this far. Seven years of loving each other,
+                            growing together, laughing together, arguing,
+                            making up, creating memories, and choosing
+                            each other over and over again bukan sinang2.
+                            Bila tingu balik at everything we've been
+                            through, saya perasan yang our love story
+                            has never been perfect, ada ja masalah saya
+                            buat kan... but it has always been ours and
+                            that's what makes it so special to me.
+                        </p>
+
+                        <p>
+                            We've had our happy days, our difficult days,
+                            our misunderstandings, and moments when things
+                            weren't easy. But through everything, you have
+                            remained someone I love deeply, someone I want
+                            to share my life with, and someone I still look
+                            forward to talking to every single day.
+                        </p>
+
+                        <p>
+                            Thank you for staying with me through the good
+                            and the bad. Thank you for your patience,
+                            your love, your care, and for putting up with
+                            me even when I can be stubborn, annoying,
+                            or difficult to understand. I know I'm not
+                            always the perfect boyfriend, and I know there
+                            are times when I could have loved you better,
+                            understood you more, or made you feel more
+                            appreciated. But please know that my love for
+                            you has never been something I take for granted.
+                        </p>
+
+                        <p>
+                            If I could go back to the beginning and do it
+                            all over again, saya tatap pilih booboo nambel
+                            one in my heart. I would choose you through
+                            the laughter, through the arguments, through
+                            the distance, and through every challenge
+                            that comes our way. Not because everything
+                            would be easy, but because aku cinta akan
+                            booboo dan mau booboo anjass.
+                        </p>
+
+                        <p>
+                            I know we still have so many things to
+                            experience together. More dates, more trips,
+                            more laughter, more stupid arguments,
+                            more late night conversations, more memories,
+                            and hopefully one day, a life where we no
+                            longer have to miss each other dari jauh huhu
+                        </p>
+
+                        <p>
+                            I don't know exactly what the future holds
+                            for us, but I know what I hope for.
+                            I hope we continue growing together.
+                            I hope we become better at understanding
+                            each other, communicating, forgiving,
+                            and loving. I hope we never stop making
+                            an effort for one another. And most importantly,
+                            I hope that no matter how much time passes,
+                            we never forget the reason we started and
+                            the love that brought us this far.
+                        </p>
+
+                        <p>
+                            Seven years with you, and you still have
+                            a special place in my heart that no one else
+                            could ever replace. NO ONE
+                        </p>
+
+                        <p>
+                            Thank you for being my girlfriend,
+                            my favorite person, my comfort,
+                            my happiness, and my home in ways
+                            I can't fully explain.
+                        </p>
+
+                        <p>
+                            Happy 7th anniversary, my love.
+                            Here's to seven years behind us,
+                            all the years ahead of us, and a love
+                            that I hope we continue choosing
+                            every single day.
+                        </p>
+
+                        <p>
+                            All the best on your career love,
+                            cepat kaya cepat pencen hwehwehwe.
+                            Im waiting for you to come home.
+                            Lets go to the concert and find good food
+                        </p>
+
+                        <p>
+                            I love you. Always, in every version
+                            of our future. ❤️
+                        </p>
+
+                        <p>
+                            Forever yours.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================= -->
+            <!-- SECTION 5: OUR SONG                       -->
+            <!-- ========================================= -->
+
+            <section
+                id="music"
+                class="section"
+            >
+
+                <div class="card section-card">
+
+                    <div class="eyebrow">
+                        our little soundtrack
+                    </div>
+
+                    <h2>
+                        Our Song ♫
+                    </h2>
+
+                    <p>
+                        Some songs remind me of you.
+                        This one is ours.
+                    </p>
+
+
+                    <!-- MUSIC PLAYER -->
+
+                    <div class="music-player">
+
+                        <div class="music-cover">
+
+                            <img
+                                src="profile.jpg"
+                                alt="Our music cover"
+                            >
+
+                        </div>
+
+
+                        <div class="music-info">
+
+                            <h3>
+                                Our Song
+                            </h3>
+
+                            <p>
+                                Made for our little universe ♡
+                            </p>
+
+                        </div>
+
+
+                        <audio
+                            id="anniversaryAudio"
+                            controls
+                            loop
+                        >
+
+                            <source
+                                src="anniversaryaudio.mp3"
+                                type="audio/mpeg"
+                            >
+
+                            Your browser does not support audio.
+
+                        </audio>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================= -->
+            <!-- FOOTER                                   -->
+            <!-- ========================================= -->
+
+            <footer class="footer">
+
+                <div class="heart">
+                    ♡
+                </div>
+
+                <p>
+                    Made with love, just for you.
+                </p>
+
+                <p>
+                    Every universe is better with you in it.
+                </p>
+
+                <p class="small">
+                    1 December 2019 — Forever
+                </p>
+
+            </footer>
+
+
+        </section>
+
+    </div>
+
+
+    <!-- ========================================= -->
+    <!-- UNLOCK MODAL                             -->
+    <!-- ========================================= -->
+
+    <div
+        class="modal"
+        id="unlock"
+    >
+
+        <div class="card modal-card">
+
+            <div class="confetti">
+                💗 ✨ 💗
+            </div>
+
+            <h2>
+                You did it, baby!
+            </h2>
+
+            <p>
+                Now come in…
+                I made this little universe just for you.
+            </p>
+
+            <button
+                class="btn"
+                onclick="enterSite()"
+            >
+                Open our universe ♡
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================================= -->
+    <!-- JAVASCRIPT FILE                          -->
+    <!-- ========================================= -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
